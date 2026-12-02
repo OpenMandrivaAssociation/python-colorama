@@ -2,12 +2,12 @@
 
 Name:		python-%{oname}
 Version:	0.4.6
-Release:	3
+Release:	4
 Summary:	Cross-platform colored terminal text
 Source0:	http://pypi.python.org/packages/source/c/%{oname}/%{oname}-%{version}.tar.gz
 License:	BSD
 Group:		Development/Python
-Url:		https://code.google.com/p/colorama/
+Url:		https://pypi.org/project/colorama/
 BuildRequires:	dos2unix
 BuildRequires:	python-setuptools
 BuildRequires:  python-wheel
